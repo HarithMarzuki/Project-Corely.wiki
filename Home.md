@@ -1,4 +1,4 @@
 Welcome to the Project-Corely wiki!
 
 
-Please head to "Architecture" to find out about her internals.
+Please head to "Architecture of Corely's mind" to find out about her internals.
